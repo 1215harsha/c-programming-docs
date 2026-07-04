@@ -2,6 +2,8 @@
 
 An interactive, modern web-based documentation and masterclass platform for learning the C Programming language. Built with React and Vite.
 
+👉 **[Live Demo](https://cprogrammingmasterclass.vercel.app/)**
+
 ## Features
 
 - **Interactive UI**: A beautiful, responsive interface designed to make learning C engaging.
